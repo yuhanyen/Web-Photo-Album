@@ -1,0 +1,5 @@
+{
+  "name": "Web Photo Album",
+  "description": "A client-side web application for organizing photos into named folders. Users can create folders, upload photos, browse their collection, and download or delete images.",
+  "requestFramePermissions": []
+}
